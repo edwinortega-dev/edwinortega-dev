@@ -29,6 +29,7 @@ I like to research or prototype first, understand the system deeply, and then ta
 - 🧾 **Electronic invoicing for Ecuador's SRI**: XML following the official schema, p12 digital signatures, SOAP submission, production and test environments
 - 📚 **Swagger documentation** for the full backend, so the whole team could integrate without friction
 - 🌙 **Dark mode**, UI optimization and performance improvements
+- 🏪 **Fiadito**, my own product: designed, built and deployed end to end (React + NestJS + Supabase), live in production
 
 ---
 
@@ -41,12 +42,16 @@ I like to research or prototype first, understand the system deeply, and then ta
 ![React](https://img.shields.io/badge/React-242424?style=flat&logo=react&logoColor=B57AE6)
 ![TypeScript](https://img.shields.io/badge/TypeScript-242424?style=flat&logo=typescript&logoColor=B57AE6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-242424?style=flat&logo=javascript&logoColor=B57AE6)
+![Vite](https://img.shields.io/badge/Vite-242424?style=flat&logo=vite&logoColor=B57AE6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-242424?style=flat&logo=tailwindcss&logoColor=B57AE6)
 
 **Backend & Data**
 
 ![NestJS](https://img.shields.io/badge/NestJS-242424?style=flat&logo=nestjs&logoColor=3FC9C9)
 ![Node.js](https://img.shields.io/badge/Node.js-242424?style=flat&logo=nodedotjs&logoColor=3FC9C9)
 ![MySQL](https://img.shields.io/badge/MySQL-242424?style=flat&logo=mysql&logoColor=3FC9C9)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-242424?style=flat&logo=postgresql&logoColor=3FC9C9)
+![Supabase](https://img.shields.io/badge/Supabase-242424?style=flat&logo=supabase&logoColor=3FC9C9)
 ![Firebase](https://img.shields.io/badge/Firebase-242424?style=flat&logo=firebase&logoColor=3FC9C9)
 ![Swagger](https://img.shields.io/badge/Swagger-242424?style=flat&logo=swagger&logoColor=3FC9C9)
 ![Strapi](https://img.shields.io/badge/Strapi-242424?style=flat&logo=strapi&logoColor=3FC9C9)
@@ -58,6 +63,7 @@ I like to research or prototype first, understand the system deeply, and then ta
 ![Postman](https://img.shields.io/badge/Postman-242424?style=flat&logo=postman&logoColor=CBA135)
 ![Notion](https://img.shields.io/badge/Notion-242424?style=flat&logo=notion&logoColor=CBA135)
 ![Vercel](https://img.shields.io/badge/Vercel-242424?style=flat&logo=vercel&logoColor=CBA135)
+![Render](https://img.shields.io/badge/Render-242424?style=flat&logo=render&logoColor=CBA135)
 
 **Currently strengthening:** Docker · AWS · Python (basics)
 
@@ -86,6 +92,7 @@ I like to research or prototype first, understand the system deeply, and then ta
 
 | Project | Description | Stack |
 |---|---|---|
+| ⭐ [Fiadito](https://fiadito-tan.vercel.app) | Personal project: a web app that replaces the paper notebook shopkeepers use to track credit ("fiados") in neighborhood stores. Record multi-product debts and payments, see each customer's balance and history, and send a WhatsApp payment reminder in one tap. Google sign-in via Firebase Auth, photos in Supabase Storage, i18n-ready. I designed, built and deployed it (frontend on Vercel, API on Render). | React · NestJS · TypeScript · PostgreSQL · Supabase · TypeORM · Tailwind |
 | [TecniGo](https://play.google.com/store/apps/details?id=com.domsrn) | On-demand marketplace on Google Play connecting users with technical service professionals. I built push notifications end to end, real-time WebSocket state sync, deep linking, reCAPTCHA-protected auth flows and dark mode. Still collaborating as a freelancer. | React Native · NestJS · Firebase · Expo |
 | TramitesRN *(private)* | REST API and mobile app for internal document/signature management in Ecuador. Includes an SRI-compliant electronic invoicing module (RUC lookup, p12 signatures, XML, SOAP), a fully Swagger-documented API, MySQL database, configurable file storage (S3-ready) and external service integrations. A Strapi prototype validated the vehicle-debt payment flow. | React Native · NestJS · MySQL · Swagger · Strapi |
 
